@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Trained models
+*.pt
+*.pth
+
+# Dataset
+data/m30k/
+
+# SentencePiece temp
+*.vocab
+
+# Mac
+.DS_Store
